@@ -6,7 +6,7 @@ import { User, UserDocument } from '../db/schema/users.schema';
 import { CreateAuthDto } from './dto/create-auth.dto';
 import { UpdateAuthDto } from './dto/update-auth.dto';
 import { LoginAuthDto } from './dto/login-auth.dto';
-
+`                                       `
 @Injectable()
 export class AuthService {
   constructor(
